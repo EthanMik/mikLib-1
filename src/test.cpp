@@ -6,7 +6,10 @@ using namespace mik;
 void relative_mode_constants()
 {
 	default_constants();
-	chassis.set_drive_constants(10, 0, 0, 0, 0);
+	chassis.set_drive_constants(10, 1.4, 0.02, 8.2, 3);
+	chassis.set_heading_constants(6, -4, 0, 1, 0);
+	chassis.set_turn_constants(12, 0.3, 0, 2.62, 0);
+	chassis.set_swing_constants(12, .3, .001, 2, 15);
 }
 
 void odom_mode_constants()

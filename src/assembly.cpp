@@ -2,7 +2,7 @@
 
 using namespace vex;
 
-bool Red_Alliance = true;
+bool Red_Alliance = false;
 int intakeState = 0; // 0 = stopped, 1 = forward, 2 = lower intake forward + top intake reverse -1 = reverse
 
 // Pass in the devices we want to use

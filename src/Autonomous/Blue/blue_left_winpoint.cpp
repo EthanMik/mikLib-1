@@ -16,6 +16,7 @@ std::string blue_left_winpoint(bool calibrate, mik::auto_variation var, bool get
         Red_Alliance = false;
         return "";
     }
+    Red_Alliance = false;
     blue_right_winpoint(calibrate, var, get_name);
 
     return "";

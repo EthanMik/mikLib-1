@@ -34,15 +34,13 @@ Chassis chassis(
 	2.75,  // Forward Tracker wheel diameter in inches (negative flips direction)
 	0,	   // Forward Tracker center distance in inches (a positive distance corresponds to a tracker on the right side of the robot, negative is left)
 
-	-1, // Sideways tracker port (Don't have one)
+	0, // Sideways tracker port (Don't have one)
 	0,	// Sideways tracker wheel diameter in inches (negative flips direction)
 	0,	// Sideways tracker wheel diameter in inches (negative flips direction)
 
-	mik::distance_reset({
-		// A distance sensor that is mounted on the front of the robot and is offset by 5 inches to the right and 3.5 inches forward from the tracking center
-		// mik::distance(PORT17, rear_sensor, 5, 3.5)
-		// mik::distance(PORT17, rear_sensor, 5, 3.5)
-	}));
+	mik::distance_reset({// A distance sensor that is mounted on the front of the robot and is offset by 5 inches to the right and 3.5 inches forward from the tracking center
+						 mik::distance(PORT6, front_sensor, 7, -3.5),
+						 mik::distance(PORT17, right_sensor, 7, -3.5)}));
 
 Assembly assembly(
 	mik::motor_group({
