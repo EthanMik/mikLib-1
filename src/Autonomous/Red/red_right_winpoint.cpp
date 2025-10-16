@@ -16,15 +16,6 @@ std::string red_right_winpoint(bool calibrate, mik::auto_variation var, bool get
         return "";
     }
     odom_constants();
-    intake_forward();
-    chassis.moveToPoint(-23.2, -22.5, 1000);
-    wait(.5, sec);
-
-    chassis.turnToHeading(90, 1000);
-    chassis.moveToPoint(-11.1, -10.8, 1000);
-    wait(1, sec);
-    
-        /*
     chassis.turn_to_point(-23.2, -22.5);
 
     intake_forward();
@@ -51,6 +42,5 @@ std::string red_right_winpoint(bool calibrate, mik::auto_variation var, bool get
     chassis.turn_to_point(-29.8, -47.5, {.angle_offset = 180});
     chassis.drive_to_point(-29.8, -47.5);
     intake_forward();
-    */
     return "";
 }
